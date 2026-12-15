@@ -8,6 +8,8 @@ The work happens under [Sparky Venture Labs](https://github.com/Sparky-Venture-L
   Mac and hardware work
 - **Printer Studio:** starting 3D printer settings for iPhone and iPad, on the
   [App Store](https://apps.apple.com/us/app/printer-studio/id6779811553)
+- **WirePlan:** rack elevations, wiring diagrams and cable schedules from an AV equipment list, coming soon at
+  [wireplanav.com](https://wireplanav.com)
 - **Crewnyx:** crew management for AV, low-voltage and security companies, coming soon at
   [crewnyx.com](https://crewnyx.com)
 
